@@ -1,0 +1,22 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemon Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Welcome to pokemon finder</h1>
+
+    <div>
+      <input id="searchbar" type="text" placeholder="Enter pokemon name" />
+      <button onclick="fetchData()" id="fethPokemon">Fetch Pokemon</button>
+      <br>
+      <img src="" alt="Pokemon Image" id="pokemonImage" style="display: none;"/><br>
+      <p id="pokemonHeight"></p>
+      <p id="pokemonWeight"></p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
